@@ -29,7 +29,7 @@ env:
 jobs:
   code_quality:
     name: Code quality
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
 
@@ -56,7 +56,7 @@ jobs:
 
   test:
     name: Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
       actions: write
@@ -112,7 +112,7 @@ jobs:
 
   publish_to_testpypi:
     name: Publish to TestPyPI
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs:
       - code_quality
       - test
@@ -148,7 +148,7 @@ jobs:
 
   publish_to_pypi:
     name: Publish to PyPI
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs:
       - code_quality
       - test
